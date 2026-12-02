@@ -1,0 +1,5 @@
+"Rule","Components"
+"Kaiser (eigenvalue > 1)",2
+"Cumulative >= 80%",3
+"Broken-stick",1
+"Parallel analysis",2
